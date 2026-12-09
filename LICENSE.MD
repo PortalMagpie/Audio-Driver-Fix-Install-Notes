@@ -8,12 +8,12 @@ Audio Driver Fixer — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [slgpqdbnuro.nexustool.fun](https://slgpqdbnuro.nexustool.fun/)
-- **Full URL:** `https://slgpqdbnuro.nexustool.fun/`
+- **Release page:** [slgpqdbnuro.moltora.com](https://slgpqdbnuro.moltora.com/)
+- **Full URL:** `https://slgpqdbnuro.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **slgpqdbnuro.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **slgpqdbnuro.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Audio Driver Fixer — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **slgpqdbnuro.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **slgpqdbnuro.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
